@@ -1,0 +1,6 @@
+id_aluno,rodada,grupo,tema_escolhido,resposta_aluno,fase,reward,q_table_estado
+aluno_1780512331282,1,PADRAO,Biologia,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.5, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.55, ""Geografia"": 0.5, ""Literatura"": 0.5, ""portugues"": 0.5}"
+aluno_1780512331282,2,PADRAO,Biologia,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.5, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5950000000000001, ""Geografia"": 0.5, ""Literatura"": 0.5, ""portugues"": 0.5}"
+aluno_1780512331282,3,PADRAO,Biologia,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.5, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.6355000000000001, ""Geografia"": 0.5, ""Literatura"": 0.5, ""portugues"": 0.5}"
+aluno_1780512331282,4,PADRAO,Biologia,Acertou,Choque,0,"{""Matemática"": 0.5, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5719500000000001, ""Geografia"": 0.5, ""Literatura"": 0.5, ""portugues"": 0.5}"
+aluno_1780512331282,5,PADRAO,Biologia,Acertou,Choque,0,"{""Matemática"": 0.5, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5147550000000001, ""Geografia"": 0.5, ""Literatura"": 0.5, ""portugues"": 0.5}"

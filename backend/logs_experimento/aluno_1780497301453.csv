@@ -1,0 +1,2 @@
+id_aluno,rodada,grupo,tema_escolhido,resposta_aluno,fase,reward,q_table_estado
+aluno_1780497301453,1,PADRAO,Física,Errou,Normal/Recuperacao,0,"{""Matemática"": 0.5, ""História"": 0.5, ""Física"": 0.45, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.5, ""portugues"": 0.5}"

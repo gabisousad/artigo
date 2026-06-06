@@ -1,0 +1,10 @@
+id_aluno,rodada,grupo,tema_escolhido,resposta_aluno,fase,reward,q_table_estado
+aluno_1780511747932,1,EMA,Física,Errou,Normal/Recuperacao,0,"{""Matemática"": 0.5, ""História"": 0.5, ""Física"": 0.4, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.5, ""portugues"": 0.5}"
+aluno_1780511747932,2,EMA,Matemática,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.6, ""História"": 0.5, ""Física"": 0.4, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.5, ""portugues"": 0.5}"
+aluno_1780511747932,3,EMA,Matemática,Errou,Normal/Recuperacao,0,"{""Matemática"": 0.48, ""História"": 0.5, ""Física"": 0.4, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.5, ""portugues"": 0.5}"
+aluno_1780511747932,4,EMA,portugues,Errou,Choque,0,"{""Matemática"": 0.48, ""História"": 0.5, ""Física"": 0.4, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.5, ""portugues"": 0.4}"
+aluno_1780511747932,5,EMA,História,Acertou,Choque,0,"{""Matemática"": 0.48, ""História"": 0.4, ""Física"": 0.4, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.5, ""portugues"": 0.4}"
+aluno_1780511747932,6,EMA,Literatura,Acertou,Choque,0,"{""Matemática"": 0.48, ""História"": 0.4, ""Física"": 0.4, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.4, ""portugues"": 0.4}"
+aluno_1780511747932,7,EMA,Biologia,Errou,Normal/Recuperacao,0,"{""Matemática"": 0.48, ""História"": 0.4, ""Física"": 0.4, ""Biologia"": 0.4, ""Geografia"": 0.5, ""Literatura"": 0.4, ""portugues"": 0.4}"
+aluno_1780511747932,8,EMA,Geografia,Errou,Normal/Recuperacao,0,"{""Matemática"": 0.48, ""História"": 0.4, ""Física"": 0.4, ""Biologia"": 0.4, ""Geografia"": 0.4, ""Literatura"": 0.4, ""portugues"": 0.4}"
+aluno_1780511747932,9,EMA,Matemática,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.584, ""História"": 0.4, ""Física"": 0.4, ""Biologia"": 0.4, ""Geografia"": 0.4, ""Literatura"": 0.4, ""portugues"": 0.4}"

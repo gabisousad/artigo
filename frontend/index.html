@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma de Avaliação Educacional - UFC</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Plataforma de Avaliação Educacional</h1>
+    <h2>Sistema de Apoio ao Aprendizado</h2>
+    <hr>
+
+    <div id="tcleBlock" style="display: block;">
+        <p style="text-align: justify; font-size: 14px; color: #333; line-height: 1.6;">
+            <strong>Termo de Consentimento Livre e Esclarecido (TCLE):</strong><br>
+            Este sistema faz parte de um projeto de pesquisa sobre plataformas de recomendação educacional desenvolvido no Campus de Russas da Universidade Federal do Ceará (UFC). Ao clicar em iniciar, você autoriza a coleta anônima dos registros de suas respostas e do tempo de execução estritamente para análise estatística acadêmica. Nenhuma informação de identidade pessoal ou dados sensíveis serão armazenados ou vinculados ao seu histórico de navegação.
+        </p>
+        <button type="button" onclick="iniciarExperimento(event)" style="background: #0056b3; color: white; font-weight: bold; width: 100%; padding: 12px; border: none; border-radius: 4px; cursor: pointer;">
+            Li os termos e desejo iniciar o questionário
+        </button>
+    </div>
+
+    <div id="gameBlock" style="display: none;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px;">
+            <div id="badgeGrupo" style="color: #666; font-size: 13px; font-weight: bold;">Identificador de Sessão Carregando...</div>
+        </div>
+        
+        <hr>
+        
+        <h3 id="topic" style="color: #495057; font-size: 16px; margin-top: 15px;"></h3>
+        <h2 id="question" style="color: #212529; font-size: 20px; margin-top: 10px;"></h2>
+        
+        <div id="options" style="margin: 20px 0;"></div>
+
+        <div style="margin-top: 20px;">
+            <button id="submitBtn" type="button" onclick="submitAnswer(event)" style="background: #0056b3; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; font-size: 16px; display: inline-block;">
+                Confirmar Resposta
+            </button>
+            
+            <button id="nextBtn" type="button" onclick="nextQuestionFlow(event)" style="background: #28a745; color: white; border: none; padding: 10px 20px; border-radius: 4px; cursor: pointer; font-size: 16px; display: none;">
+                Avançar
+            </button>
+        </div>
+        
+        <div id="feedback" style="margin-top: 20px;"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

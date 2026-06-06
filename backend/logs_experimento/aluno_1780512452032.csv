@@ -1,0 +1,10 @@
+id_aluno,rodada,grupo,tema_escolhido,resposta_aluno,fase,reward,q_table_estado
+aluno_1780512452032,1,PADRAO,Matemática,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.55, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.5, ""portugues"": 0.5}"
+aluno_1780512452032,2,PADRAO,Literatura,Errou,Normal/Recuperacao,0,"{""Matemática"": 0.55, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.45, ""portugues"": 0.5}"
+aluno_1780512452032,3,PADRAO,Matemática,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.5950000000000001, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.45, ""portugues"": 0.5}"
+aluno_1780512452032,4,PADRAO,Matemática,Errou,Choque,0,"{""Matemática"": 0.5355000000000001, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.45, ""portugues"": 0.5}"
+aluno_1780512452032,5,PADRAO,Matemática,Acertou,Choque,0,"{""Matemática"": 0.4819500000000001, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.45, ""portugues"": 0.5}"
+aluno_1780512452032,6,PADRAO,Geografia,Acertou,Choque,0,"{""Matemática"": 0.4819500000000001, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.45, ""Literatura"": 0.45, ""portugues"": 0.5}"
+aluno_1780512452032,7,PADRAO,História,Errou,Normal/Recuperacao,0,"{""Matemática"": 0.4819500000000001, ""História"": 0.45, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.45, ""Literatura"": 0.45, ""portugues"": 0.5}"
+aluno_1780512452032,8,PADRAO,Física,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.4819500000000001, ""História"": 0.45, ""Física"": 0.55, ""Biologia"": 0.5, ""Geografia"": 0.45, ""Literatura"": 0.45, ""portugues"": 0.5}"
+aluno_1780512452032,9,PADRAO,Física,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.4819500000000001, ""História"": 0.45, ""Física"": 0.5950000000000001, ""Biologia"": 0.5, ""Geografia"": 0.45, ""Literatura"": 0.45, ""portugues"": 0.5}"

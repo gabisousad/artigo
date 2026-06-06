@@ -1,0 +1,2 @@
+id_aluno,rodada,grupo,tema_escolhido,resposta_aluno,fase,reward,q_table_estado
+aluno_1780508900408,1,EMA,Matemática,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.6, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.5, ""portugues"": 0.5}"

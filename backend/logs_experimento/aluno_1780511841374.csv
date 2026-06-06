@@ -1,0 +1,10 @@
+id_aluno,rodada,grupo,tema_escolhido,resposta_aluno,fase,reward,q_table_estado
+aluno_1780511841374,1,PADRAO,Literatura,Errou,Normal/Recuperacao,0,"{""Matemática"": 0.5, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.45, ""portugues"": 0.5}"
+aluno_1780511841374,2,PADRAO,Literatura,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.5, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.5, ""Literatura"": 0.505, ""portugues"": 0.5}"
+aluno_1780511841374,3,PADRAO,Geografia,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.5, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.55, ""Literatura"": 0.505, ""portugues"": 0.5}"
+aluno_1780511841374,4,PADRAO,Geografia,Acertou,Choque,0,"{""Matemática"": 0.5, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.49500000000000005, ""Literatura"": 0.505, ""portugues"": 0.5}"
+aluno_1780511841374,5,PADRAO,Literatura,Acertou,Choque,0,"{""Matemática"": 0.5, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.49500000000000005, ""Literatura"": 0.4545, ""portugues"": 0.5}"
+aluno_1780511841374,6,PADRAO,Matemática,Acertou,Choque,0,"{""Matemática"": 0.45, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.49500000000000005, ""Literatura"": 0.4545, ""portugues"": 0.5}"
+aluno_1780511841374,7,PADRAO,Geografia,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.45, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.5455000000000001, ""Literatura"": 0.4545, ""portugues"": 0.5}"
+aluno_1780511841374,8,PADRAO,Geografia,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.45, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.5909500000000001, ""Literatura"": 0.4545, ""portugues"": 0.5}"
+aluno_1780511841374,9,PADRAO,Geografia,Acertou,Normal/Recuperacao,1,"{""Matemática"": 0.45, ""História"": 0.5, ""Física"": 0.5, ""Biologia"": 0.5, ""Geografia"": 0.631855, ""Literatura"": 0.4545, ""portugues"": 0.5}"
